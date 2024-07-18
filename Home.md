@@ -2,7 +2,7 @@
 
 ## Capturar trafico de red
 
-Para capturar el trafico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `serenity.conf`
+Para capturar el trafico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`
 
 Una vez realizada esta configuración podremos capturar todo el trafico como se muestra a continuación:
 
@@ -20,7 +20,7 @@ for (LogEntry entry : entries) {
 
 ## Capturar mensajes de la consola del navegador
 
-Para capturar los mensajes de la consola debemos configurar la capability `"goog:loggingPrefs"  {"browser": "ALL"}` en el archivo `serenity.conf`
+Para capturar los mensajes de la consola debemos configurar la capability `"goog:loggingPrefs"  {"browser": "ALL"}` en el archivo `src/test/resources/serenity.conf`
 
 Una vez realizada esta configuración podremos capturar todos los mensajes como se muestra a continuación:
 

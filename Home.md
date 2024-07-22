@@ -48,11 +48,11 @@ for (String winHandle : getDriver().getWindowHandles()) {
 }
 ```
 
-### Capturar trafico de red
+### Capturar tráfico de red
 
-Para capturar el trafico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`
+Para capturar el tráfico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`
 
-Una vez realizada esta configuración podremos capturar todo el trafico como se muestra a continuación:
+Una vez realizada esta configuración podremos capturar todo el tráfico como se muestra a continuación:
 
 ```java
 List<LogEntry> entries = getDriver().manage().logs().get(LogType.PERFORMANCE).getAll();

@@ -20,7 +20,9 @@ public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo
 public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo").locatedBy("xpath://input[@value='Find Flights']");
 ```
 
-- Búsqueda mediante Page Elements 
+- Búsqueda mediante Page Elements
+
+Utilizando los ___Page Elements___ nuestros test son mas resilientes debido a que no basamos la búsqueda en estructuras fijas sino que buscamos los elementos como lo ve el usuario
 
 ```java
 public static final Target BUTTON_FIND_FLIGHTS = Button.withText("Find Flights").called("Botón Buscar Vuelo");

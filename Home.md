@@ -7,8 +7,17 @@ Los frameworks basados en selenium localizan los elementos usando CSS o XPATH. E
 Por ejemplo si tenemos el siguiente elemento web:
 
 ```html
-<button type="submit" name="action" value="default" class="c1d1b1e07 c94ec4107 c3a9491fe cc1fd6969 _button-login-id importantRule" data-action-button-primary="true">Continuar</button>
+<label class="cf59a1f59 no-js c6fb1f00d ca974173a" for="username">Correo electrónico*</label>
+<input class="input c19ad00c3 c30d9afca" inputmode="email" name="username" id="username" type="text" value="" required="" autocomplete="email" autocapitalize="none" spellcheck="false" autofocus="">
 ```
+
+Si buscamos el elemento con CSS o XPATH utilizamos el siguiente locator:
+
+```java
+public static final Target BUTTON_CONTINUAR = Target.the("Botón Continuar").locatedBy("//button[contains(text(),'Continuar')]");
+```
+
+Mediante Page Elements 
 
 
 # Funcionalidades avanzadas

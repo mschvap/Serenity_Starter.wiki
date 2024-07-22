@@ -1,4 +1,4 @@
-## Mejores Practica
+## Mejores Practicas
 
 ### Uso de locators orientados a la interfaz de usuario
 

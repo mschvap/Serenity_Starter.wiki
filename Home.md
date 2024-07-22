@@ -1,10 +1,6 @@
-# Mejores Practica
- 
---
---
--- -
+## Mejores Practica
 
-## Uso de locators orientados a la interfaz de usuario
+### Uso de locators orientados a la interfaz de usuario
 
 Los frameworks basados en selenium localizan los elementos usando CSS o XPATH. Estos selectores están atados al DOM que puede llegar a cambiar con frecuencia y esto hace que nuestros test sean inestables. Para evitar este problema podemos utilizar Serenity Page Elements, los cuales están orientados a la interfaz de usuario.
 
@@ -30,10 +26,10 @@ Búsqueda mediante Page Elements
 public static final Target BUTTON_FIND_FLIGHTS = Button.withText("Find Flights").called("Botón Buscar Vuelo");
 ```
 
-# Funcionalidades avanzadas
+## Funcionalidades avanzadas
 
 
-## Abrir una nueva pestaña
+### Abrir una nueva pestaña
 
 Para abrir una nueva pestaña y cambiar el contexto debemos escribir el siguiente código:
 
@@ -48,7 +44,7 @@ for (String winHandle : getDriver().getWindowHandles()) {
 }
 ```
 
-## Capturar trafico de red
+### Capturar trafico de red
 
 Para capturar el trafico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`
 
@@ -66,7 +62,7 @@ for (LogEntry entry : entries) {
 }
 ```
 
-## Capturar mensajes de la consola del navegador
+### Capturar mensajes de la consola del navegador
 
 Para capturar los mensajes de la consola debemos configurar la capability `"goog:loggingPrefs"  {"browser": "ALL"}` en el archivo `src/test/resources/serenity.conf`
 
@@ -83,6 +79,4 @@ for (LogEntry entry : entries) {
     System.out.println(new Date(entry.getTimestamp()) + " " + entry.getLevel() + " " + entry.getMessage());
 }
 ```
-
-# Mejores Practicas
 

@@ -1,5 +1,3 @@
-# Funcionalidades avanzadas
-
 # Mejores Practicas
 
 ## Uso de locators orientados a la interfaz de usuario
@@ -11,6 +9,9 @@ Por ejemplo si tenemos el siguiente elemento web:
 ```html
 <button type="submit" name="action" value="default" class="c1d1b1e07 c94ec4107 c3a9491fe cc1fd6969 _button-login-id importantRule" data-action-button-primary="true">Continuar</button>
 ```
+
+
+# Funcionalidades avanzadas
 
 ## Abrir una nueva pestaña
 

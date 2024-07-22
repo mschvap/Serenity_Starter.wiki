@@ -9,20 +9,23 @@ Los frameworks basados en selenium localizan los elementos usando CSS o XPATH. E
 Por ejemplo si tenemos el siguiente elemento web:
 
 ```html
-<label class="cf59a1f59 no-js c6fb1f00d ca974173a" for="username">Correo electrónico*</label>
-<input class="input c19ad00c3 c30d9afca" inputmode="email" name="username" id="username" type="text" value="" required="" autocomplete="email" autocapitalize="none" spellcheck="false" autofocus="">
+<input type="submit" class="btn btn-primary" value="Find Flights">
 ```
 
-Si buscamos el elemento con CSS o XPATH utilizamos el siguiente locator:
+Buscando elemento con CSS o XPATH
 
 ```java
-public static final Target INPUT_USUARIO_LOGIN = Target.the("Input de usuario").located(By.id("username"));
+public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo").locatedBy("css:input[value='Find Flights']");
 ```
 
-Mediante Page Elements 
+```java
+public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo").locatedBy("xpath://input[@value='Find Flights']");
+```
+
+Búsqueda mediante Page Elements 
 
 ```java
-public static final Target INPUT_USUARIO_LOGIN = InputField.withLabel("Correo electrónico*").called("Input de usuario");
+public static final Target BUTTON_FIND_FLIGHTS = Button.withText("Find Flights").called("Botón Buscar Vuelo");
 ```
 
 # Funcionalidades avanzadas

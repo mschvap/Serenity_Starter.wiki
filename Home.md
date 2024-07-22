@@ -2,7 +2,7 @@
 
 ### Uso de locators orientados a la interfaz de usuario
 
-Los frameworks basados en selenium localizan los elementos usando CSS o XPATH. Estos selectores están atados al DOM que puede llegar a cambiar con frecuencia y esto hace que nuestros test sean inestables. Para evitar este problema podemos utilizar ___Serenity Page Elements___, los cuales están orientados a la interfaz de usuario.
+Los frameworks basados en selenium localizan los elementos usando CSS o XPATH. Estos selectores están atados a la estructura del DOM que puede llegar a cambiar con frecuencia y esto hace que nuestros test sean inestables. Para evitar este problema podemos utilizar ___Serenity Page Elements___, los cuales están orientados a la interfaz de usuario.
 
 Por ejemplo si tenemos el siguiente elemento web:
 

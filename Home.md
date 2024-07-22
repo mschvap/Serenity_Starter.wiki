@@ -14,11 +14,14 @@ Por ejemplo si tenemos el siguiente elemento web:
 Si buscamos el elemento con CSS o XPATH utilizamos el siguiente locator:
 
 ```java
-public static final Target BUTTON_CONTINUAR = Target.the("Botón Continuar").locatedBy("//button[contains(text(),'Continuar')]");
+public static final Target INPUT_USUARIO_LOGIN = Target.the("Input de usuario").located(By.id("username"));
 ```
 
 Mediante Page Elements 
 
+```java
+public static final Target INPUT_USUARIO_LOGIN = InputField.withLabel("Correo electrónico*").called("Input de usuario");
+```
 
 # Funcionalidades avanzadas
 

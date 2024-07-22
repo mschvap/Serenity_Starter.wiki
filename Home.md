@@ -1,4 +1,16 @@
-# Funciones avanzadas
+# Funcionalidades avanzadas
+
+# Mejores Practicas
+
+## Uso de locators orientados a la interfaz de usuario
+
+Los frameworks basados en selenium localizan los elementos usando CSS o XPATH. Estos selectores están atados al DOM que puede llegar a cambiar con frecuencia y esto hace que nuestros test sean inestables. Para evitar este problema podemos utilizar Serenity Page Elements, los cuales están orientados a la interfaz de usuario.
+
+Por ejemplo si tenemos el siguiente elemento web:
+
+```html
+<button type="submit" name="action" value="default" class="c1d1b1e07 c94ec4107 c3a9491fe cc1fd6969 _button-login-id importantRule" data-action-button-primary="true">Continuar</button>
+```
 
 ## Abrir una nueva pestaña
 
@@ -50,4 +62,6 @@ for (LogEntry entry : entries) {
     System.out.println(new Date(entry.getTimestamp()) + " " + entry.getLevel() + " " + entry.getMessage());
 }
 ```
+
+# Mejores Practicas
 

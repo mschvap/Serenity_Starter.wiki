@@ -10,7 +10,7 @@ Por ejemplo si tenemos el siguiente elemento web:
 <input type="submit" class="btn btn-primary" value="Find Flights">
 ```
 
-Buscando elemento con CSS o XPATH
+- Buscando elemento con CSS o XPATH
 
 ```java
 public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo").locatedBy("css:input[value='Find Flights']");
@@ -20,7 +20,7 @@ public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo
 public static final Target BUTTON_FIND_FLIGHTS = Target.the("Botón Buscar Vuelo").locatedBy("xpath://input[@value='Find Flights']");
 ```
 
-Búsqueda mediante Page Elements 
+- Búsqueda mediante Page Elements 
 
 ```java
 public static final Target BUTTON_FIND_FLIGHTS = Button.withText("Find Flights").called("Botón Buscar Vuelo");

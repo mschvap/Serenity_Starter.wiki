@@ -26,6 +26,10 @@ Búsqueda mediante Page Elements
 public static final Target BUTTON_FIND_FLIGHTS = Button.withText("Find Flights").called("Botón Buscar Vuelo");
 ```
 
+> [!NOTE] 
+> * Para más información consultar la [documentación oficial](https://serenity-bdd.github.io/docs/guide/page_elements)
+>
+
 ## Funcionalidades avanzadas
 
 

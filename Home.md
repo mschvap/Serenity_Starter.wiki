@@ -65,7 +65,7 @@ try {
 
 Para cambiar atributos de estilo podemos utilizar el siguiente código
 
-- Utilizando WebElement
+- Utilizando ___WebElement___
 
 ```java
 JavascriptExecutor js = (JavascriptExecutor) getDriver();
@@ -73,7 +73,7 @@ WebElement element = getDriver().findElement(By.xpath("//tbody/tr[1]/td[1]/input
 js.executeScript("arguments[0].setAttribute('style', 'border-color:red')", element);
 ```
 
-- Utilizando Target
+- Utilizando ___Target___
 
 ```java
 //Target

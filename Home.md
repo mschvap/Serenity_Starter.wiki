@@ -49,6 +49,18 @@ for (String winHandle : getDriver().getWindowHandles()) {
 }
 ```
 
+### Implementar espera forzada
+
+Para implementar la función sleep podemos usar el siguiente código:
+
+```java
+try {
+    Thread.sleep(5000);
+} catch (InterruptedException e) {
+    e.printStackTrace();
+}
+```
+
 ### Capturar tráfico de red
 
 Para capturar el tráfico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`

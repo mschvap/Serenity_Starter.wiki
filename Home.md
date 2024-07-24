@@ -61,6 +61,39 @@ try {
 }
 ```
 
+### Cambiar atributos de estilo
+
+Para cambiar atributos de estilo podemos utilizar el siguiente código
+
+- Utilizando WebElement
+
+```java
+JavascriptExecutor js = (JavascriptExecutor) getDriver();
+WebElement element = getDriver().findElement(By.xpath("//tbody/tr[1]/td[1]/input[1]"));
+js.executeScript("arguments[0].setAttribute('style', 'border-color:red')", element);
+```
+
+- Utilizando Target
+
+```java
+//Target
+public static final Target BUTTON_CHOOSE_FLIGHT = Target.the("Boton Elegir Vuelo").locatedBy("//tbody/tr[1]/td[1]/input[1]");
+
+//Reemplazo
+WebElement element = getDriver().findElement(By.xpath(BUTTON_CHOOSE_FLIGHT.getCssOrXPathSelector()));
+((JavascriptExecutor)getDriver()).executeScript("arguments[0].setAttribute('style', 'border-color:red')", element);
+```
+
+Para implementar la función sleep podemos usar el siguiente código:
+
+```java
+try {
+    Thread.sleep(5000);
+} catch (InterruptedException e) {
+    e.printStackTrace();
+}
+```
+
 ### Capturar tráfico de red
 
 Para capturar el tráfico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`

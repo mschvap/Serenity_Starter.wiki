@@ -84,16 +84,6 @@ WebElement element = getDriver().findElement(By.xpath(BUTTON_CHOOSE_FLIGHT.getCs
 ((JavascriptExecutor)getDriver()).executeScript("arguments[0].setAttribute('style', 'border-color:red')", element);
 ```
 
-Para implementar la función sleep podemos usar el siguiente código:
-
-```java
-try {
-    Thread.sleep(5000);
-} catch (InterruptedException e) {
-    e.printStackTrace();
-}
-```
-
 ### Capturar tráfico de red
 
 Para capturar el tráfico de red debemos configurar la capability `"goog:loggingPrefs"  {"performance": "ALL"}` en el archivo `src/test/resources/serenity.conf`

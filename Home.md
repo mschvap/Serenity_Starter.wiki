@@ -42,7 +42,7 @@ Para poder buscar e interactuar con elementos dentro de los shadow DOM veamos el
 
 Para buscarlo en la consola del navegador lo podemos hacer con la siguiente query:
 
-´document.querySelector('#shadow-host').shadowRoot.querySelector('#ShadowedInput')´
+`document.querySelector('#shadow-host').shadowRoot.querySelector('#ShadowedInput')`
 
 En donde el primer elemento es el shadow host y el segundo elemento es el que queremos localizar dentro del shadow DOM
 
@@ -51,6 +51,9 @@ Una vez localizado el elemento host y el elemento target podemos armar el select
 ```java
 public static final Target WEB_SHADOW_ELEMENT= Target.the("Elemento Web a Interactuar").located(ByShadow.cssSelector("#ShadowedInput","#shadow-host"));
 ```
+
+
+
 
 > [!NOTE] 
 > * Para más información consultar la [documentación oficial](https://serenity-bdd.github.io/docs/guide/page_elements)

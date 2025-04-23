@@ -40,7 +40,7 @@ Para poder buscar e interactuar con elementos dentro de los shadow DOM veamos el
     </div>
 ```
 
-Para buscarlo en la consola del navegador lo podemos hacer con la siguiente query:
+En la consola del navegador podemos localizar el elemento con la siguiente query:
 
 `document.querySelector('#shadow-host').shadowRoot.querySelector('#ShadowedInput')`
 

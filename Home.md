@@ -28,6 +28,30 @@ Utilizando los ___Page Elements___ nuestros test son resilientes debido a que no
 public static final Target BUTTON_FIND_FLIGHTS = Button.withText("Find Flights").called("Botón Buscar Vuelo");
 ```
 
+### Uso de locators dentro de shadow DOM
+
+Para poder buscar e interactuar con elementos dentro de los shadow DOM veamos el siguiente ejemplo extraído de la documentación oficial de Serenity BDD
+
+```html
+<pre>
+    <div id="shadow-host">
+        #shadow-root
+        <input id="ShadowedInput"/>
+    </div>
+```
+
+Para buscarlo en la consola del navegador lo podemos hacer con la siguiente query:
+
+´document.querySelector('#shadow-host').shadowRoot.querySelector('#ShadowedInput')´
+
+En donde el primer elemento es el shadow host y el segundo elemento es el que queremos localizar dentro del shadow DOM
+
+Una vez localizado el elemento host y el elemento target podemos armar el selector de la siguiente manera:
+
+```java
+public static final Target WEB_SHADOW_ELEMENT= Target.the("Elemento Web a Interactuar").located(ByShadow.cssSelector("#ShadowedInput","#shadow-host"));
+```
+
 > [!NOTE] 
 > * Para más información consultar la [documentación oficial](https://serenity-bdd.github.io/docs/guide/page_elements)
 >
